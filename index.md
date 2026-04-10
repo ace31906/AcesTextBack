@@ -1,4 +1,4 @@
-# Privacy Policy for [Your Demo Name/Salon AI]
+# Privacy Policy for Aces Text Back
 
 **Last Updated: April 2026**
 
